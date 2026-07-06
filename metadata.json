@@ -1,0 +1,6 @@
+{
+  "name": "Aether AI",
+  "description": "A world-class autonomous AI agentic platform orchestrating complex pipelines and enterprise workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
